@@ -350,14 +350,14 @@
     "resistiveBoostW": 600,
     "boostName": "SurgePad",
     "chemistry": "LiFePO4",
-    "cycles": null,
-    "cyclesRetention": null,
-    "weightLb": null,
-    "dimensionsIn": null,
-    "outlets": "AC outlets rated 300 W. USB-C and USB-A ports are described; the AC outlet count, weight, and cycle count are not in the spec text on the product page. 1 car socket, 12 V 10 A (Anker user guide A1722).",
+    "cycles": 3000,
+    "cyclesRetention": "80%",
+    "weightLb": 9.1,
+    "dimensionsIn": "6.46 × 6.34 × 9.45",
+    "outlets": "3 AC outlets, 300 W rated (600 W SurgePad). 2 × 140 W USB-C plus 1 × 15 W USB-C, 1 × 12 W USB-A, and a 120 W car outlet (Anker spec data, 2026-11-29). 1 car socket, 12 V 10 A (Anker user guide A1722).",
     "launchPriceUsd": null,
     "sourceUrl": "https://www.ankersolix.com/products/c300",
-    "sourceNote": "Product page: 288 Wh and 300 W, with 600 W surge in the headline. The FAQ says the AC outlets deliver 300 W rated and 600 W with SurgePad. Willrun treats 600 W as SurgePad, not a separate motor-start rating. Weight and cycle life were not in that text."
+    "sourceNote": "Product page spec data (rechecked 2026-11-29): 288 Wh, 300 W rated / 600 W SurgePad, 3 AC outlets, 3,000+ cycles to 80%, 9.1 lb, 6.46 × 6.34 × 9.45 in, 10 ms UPS. The FAQ says the AC outlets deliver 300 W rated and 600 W with SurgePad. Willrun treats 600 W as SurgePad, not a separate motor-start rating."
   },
   {
     "slug": "anker-solix-c800",
