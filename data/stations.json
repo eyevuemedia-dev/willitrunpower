@@ -85,8 +85,8 @@
     "model": "DELTA 2",
     "capacityWh": 1024,
     "continuousW": 1800,
-    "surgeW": null,
-    "surgeAppliesToMotors": false,
+    "surgeW": 2700,
+    "surgeAppliesToMotors": true,
     "resistiveBoostW": 2200,
     "boostName": "X-Boost",
     "chemistry": "LiFePO4",
@@ -97,7 +97,7 @@
     "outlets": "6 AC outlets (1,800 W total), 2 USB-C at 100 W, 4 USB-A (2 fast-charge), a 12.6 V 10 A car outlet and 2 DC5521 ports: 15 outputs, from the US user manual.",
     "launchPriceUsd": null,
     "sourceUrl": "https://websiteoss.ecoflow.com/cms/upload/2022/12/13/EcoFlow%20DELTA%202-User%20manual%20V1.0%20%28EN%29_1670906417941.pdf",
-    "sourceNote": "US product page: about 1 kWh, 1,800 W output, X-Boost up to 2,200 W, LiFePO4, 3,000+ cycles. Weight, size, the 6 AC outlets and the 120 V rating of 1,800 W (surge 2,700 W) are from EcoFlow's US DELTA 2 user manual (V1.0). Corrected 2026-11-17: this entry earlier read the 2,700 W surge as a 230 V figure and listed 4 AC outlets."
+    "sourceNote": "US product page: about 1 kWh, 1,800 W output, X-Boost up to 2,200 W, LiFePO4, 3,000+ cycles. Weight, size, the 6 AC outlets and the 120 V rating of 1,800 W (surge 2,700 W) are from EcoFlow's US DELTA 2 user manual (V1.0). Corrected 2026-11-17: this entry earlier read the 2,700 W surge as a 230 V figure and listed 4 AC outlets. Reconciled 2026-11-30: surgeW set to the manual's 2,700 W (separate from X-Boost) and applied to motors, matching the station page, calculator and comparison pages."
   },
   {
     "slug": "ecoflow-delta-2-max",

@@ -43,7 +43,7 @@ Willrun is a static site. Every station and appliance row cites a manufacturer o
 - [EcoFlow RIVER 2 Pro vs BLUETTI AC70 (and EB70)](https://willitrunpower.com/vs/ecoflow-river-2-pro-vs-bluetti-ac70/): updated 2026-11-18. Both 768 Wh LFP, 3,000 cycles. AC70: 1,000 W / 1,500 W surge, Power Lifting 2,000 W resistive, 2 AC outlets, <=20 ms UPS, 850 W AC in (manual; 950 W Turbo on product page), 500 W solar, ~15 W self-consumption (BLUETTI), B80/B230/B300 in Power Bank mode, 22.5 lb; $359 sold out at BLUETTI US 11-18. RIVER 2 Pro: 800 W (1,600 W listed as X-Boost), 4 AC outlets, <30 ms EPS, 940 W AC (70 min), 220 W solar, no expansion, 18.2 lb; $369 (list $529) in stock at EcoFlow US 11-18; 3.2 W AC-on idle in one 230 V lab test. EB70S: 716 Wh, 800 W / 1,400 W (EB70 700 W), 200 W AC and solar, 2,500+ cycles, 21.4 lb; $429 sold out.
 - [Goal Zero Yeti 1500X vs EcoFlow DELTA 2 Max](https://willitrunpower.com/vs/goal-zero-yeti-1500x-vs-ecoflow-delta-2-max/)
 - [Anker F3800 Plus vs EcoFlow DELTA Pro 3](https://willitrunpower.com/vs/anker-solix-f3800-vs-ecoflow-delta-pro-3/): 6,000 W vs 4,000 W at 240 V; surge 37.5 A vs ~33.3 A at 240 V for well pumps; idle ~40 W (Anker) vs unpublished (15–50 W reported); 26.9 kWh vs ~12 kWh per unit; both sold out at makers 2026-11-12
-- [Jackery Explorer 2000 v2 vs Jackery Explorer 2000 Plus](https://willitrunpower.com/vs/jackery-explorer-2000-v2-vs-jackery-explorer-2000-plus/)
+- [Jackery Explorer 2000 v2 vs 2000 Plus (and HomePower 2000 Plus v2)](https://willitrunpower.com/vs/jackery-explorer-2000-v2-vs-jackery-explorer-2000-plus/): updated 2026-11-30 from Jackery support tables: 2,042 Wh both; 2,200 vs 3,000 W (TT-30); 18 vs 25 W standby; 400 vs 1,400 W solar; no expansion vs 5 packs + parallel; 39.5 vs 61.5 lb; 2000 v2 bypass 12 A; 2000 Plus link redirects to HomePower 2000 Plus v2 (2,400 W, 800 W solar, 10 ms, ≤16 W, $1,199 pre-order); 2000 v2 $999 (Nov 30); runtimes, solar harvest, CPAP nights
 
 ## Data
 - [stations.json](https://willitrunpower.com/data/stations.json)
@@ -335,6 +335,7 @@ Page: https://willitrunpower.com/appliance/danby-dcf100a5wdb/
 Category Refrigeration. Running not published W. Peak not published W. Average 24.1 W. Duty cycle none.
 Source: https://data.energystar.gov/d/8t9c-g3tn
 ENERGY STAR lists 211 kWh/year for this 10.0 cu ft manual-defrost chest freezer. Average draw is 24.1 W. Running and startup watts are not in the listing, so there is no run verdict.
+Outage plan (2026-11-30, dcf-1130): Danby's 48-hour outage protection assumes the freezer is at least 75% full, the lid stays closed and it is 32 F or colder outside the freezer; FSIS full freezer about 48 h, half full 24 h. Danby manual: no extension cords, wait 3-5 minutes before restarting, Garage Ready 0-110 F. About 23 h on 1 kWh and 1.9 days on 2 kWh stations with a published motor surge >= 1,200 W.
 
 ## Frigidaire FFFH20F3W 20 cu ft upright freezer
 
