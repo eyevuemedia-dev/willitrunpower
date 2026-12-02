@@ -385,10 +385,10 @@
     "model": "C1000",
     "capacityWh": 1056,
     "continuousW": 1800,
-    "surgeW": 2400,
-    "surgeAppliesToMotors": true,
-    "resistiveBoostW": null,
-    "boostName": null,
+    "surgeW": null,
+    "surgeAppliesToMotors": false,
+    "resistiveBoostW": 2400,
+    "boostName": "SurgePad",
     "chemistry": "LiFePO4",
     "cycles": 3000,
     "cyclesRetention": "80%",
@@ -397,7 +397,7 @@
     "outlets": "6 AC outlets, 1,800 W continuous. USB-C at 100 W and 30 W, 2 USB-A at 12 W, and a 12 V/10 A car port.",
     "launchPriceUsd": null,
     "sourceUrl": "https://web.archive.org/web/20261118114739/https://www.ankersolix.com/products/a1761111",
-    "sourceNote": "Tech specs: 1,056 Wh, LiFePO4, 3,000 cycles to 80%, 1,800 W pure sine wave, 2,400 W AC surge, 6 AC outlets, 28.44 lb. The FAQ says SurgePad is for heat-generating devices when output exceeds the rated output; the 2,400 W figure is the published AC surge."
+    "sourceNote": "Tech specs: 1,056 Wh, LiFePO4, 3,000 cycles to 80%, 1,800 W pure sine wave, a 2,400 W AC surge line, 6 AC outlets, 28.44 lb. The Anker US user guide (A1761) rates AC output at 1,800 W max and ties 2,400 W only to SurgePad, which works best with heat-generating devices and does not support devices with strict voltage requirements. No separate motor-start figure is published, so since Dec 2, 2026 Willrun treats 2,400 W as a resistive boost and uses 1,800 W for motor starts."
   },
   {
     "slug": "anker-solix-f2000",
