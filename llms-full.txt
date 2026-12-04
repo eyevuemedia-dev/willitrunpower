@@ -547,6 +547,7 @@ Page: https://willitrunpower.com/appliance/panasonic-nn-su656/
 Category Kitchen. Running 1500 W. Peak not published W. Average 1500 W. Duty cycle 1.
 Source: https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-su656wawh/
 Panasonic lists power supply 120 V / 60 Hz, microwave output 1,100 W, and microwave power consumption 1,500 W. The station has to supply the 1,500 W input, not the 1,100 W cooking output. A separate startup surge is not published. X-Boost and Power Lifting are not applied, because those modes are described for simple heating loads and a microwave is an electronic supply.
+Practical guide (2026-12-04, mw-1204): owner's manual lists 13.5 A, 1,500 W consumption, 1,100 W cooking power (IEC), 10 power levels, P10 limited to 30 min then P8, dedicated 20 A grounded circuit, extension cords not recommended. Lower power levels on a conventional (non-inverter) oven cycle full power, so size for 1,500 W at any setting. Recommend at least 1,800 W continuous; 25 Wh per minute on HIGH; about 11 three-minute reheats per 1 kWh station charge with AC switched off between uses. On 1,800 W stations, pause the refrigerator while cooking.
 
 ## TP-Link Archer AX73 router, networked standby
 
