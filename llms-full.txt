@@ -449,6 +449,7 @@ Page: https://willitrunpower.com/appliance/amana-amnd501bw/
 Category Cooling. Running 485 W. Peak not published W. Average 485 W. Duty cycle none.
 Source: https://data.energystar.gov/d/mgiu-hu4z
 ENERGY STAR lists 49.43 pints/day, integrated energy factor 2.01 L/kWh, and 520 kWh/year. Operating draw at the rated test condition is (49.43 × 0.473176 L/pint ÷ 24 h) ÷ 2.01 L/kWh × 1,000 = 485 W. That is the draw while it is removing water at the rated rate, not a whole-year average. Startup watts are not published.
+Practical guide (2026-12-05, amana-1205): Amana's AMND501AW spec sheet lists 7 A at 115 V (~805 W nameplate); size continuous output for 805 W and motor surge for about 1,455 W (3x running; surge not published). About 1.7 h per 1 kWh station and ~3.7 pints of water removed per charge at the rated condition; manual: no extension cords, 41-89.6 F operating range, wait 3 minutes before restarting, 12 h on / 1 h off. Sump pump and refrigerator come first in an outage; use a generator for all-day dehumidifying.
 
 ## Frigidaire FHDD2233Y1 dehumidifier, about 22 pints/day
 
