@@ -457,6 +457,7 @@ Page: https://willitrunpower.com/appliance/frigidaire-fhdd2233y1/
 Category Cooling. Running 258 W. Peak not published W. Average 258 W. Duty cycle none.
 Source: https://data.energystar.gov/d/mgiu-hu4z
 ENERGY STAR lists 22.27 pints/day, integrated energy factor 1.70 L/kWh, and 276 kWh/year. Operating draw at the rated test condition is (22.27 × 0.473176 ÷ 24) ÷ 1.70 × 1,000 = 258 W. Startup watts are not published.
+Practical guide (2026-12-06, frig-1206): Frigidaire's spec sheet lists 250 W, 3.9 A at 115 V (~449 VA); size continuous output for 449 W and motor surge for about 774 W (3x running; surge not published). About 3.2 h per 1 kWh station and ~3 pints removed per charge at the rated condition; owner's guide: grounded outlet, no extension cord, don't switch it off by cutting power (use its own button/timer), 3-minute compressor delay, upright 1 h after moving. Sump pump and refrigerator first in an outage.
 
 ## Hunter 52774 44-inch ceiling fan, high speed
 
