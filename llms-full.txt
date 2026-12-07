@@ -414,6 +414,7 @@ Page: https://willitrunpower.com/appliance/lg-55qned85/
 Category Electronics. Running 76.9 W. Peak not published W. Average 76.9 W. Duty cycle 1.
 Source: https://data.energystar.gov/d/pd96-rr3d
 ENERGY STAR on-mode power for 55QNED85TU* is 76.9 W at a 54.6-inch viewable diagonal. Standby with the network disconnected is 0.30 W. On-mode power is what the station has to supply while the TV is on.
+Practical guide (2026-12-07, lg-1207): LG spec pages list 100 W (55QNED85TUA) and 96 W (55QNED85AUA, 178 kWh/y); ENERGY STAR 2025 55QNED85AU is 79.3 W. Plan on 100 W: about 7.6 h per 1 kWh station including 15 W inverter overhead; TV + router + LED lamp about 118 W. No start surge. Switch the station AC off when the TV is off.
 
 ## Sansui LE-32T1 32-inch TV
 
@@ -465,6 +466,7 @@ Page: https://willitrunpower.com/appliance/hunter-52774/
 Category Fans. Running 12.5 W. Peak not published W. Average 12.5 W. Duty cycle 1.
 Source: https://data.energystar.gov/d/2te3-nmxp
 ENERGY STAR lists high speed at 12.5 W, low speed at 1.6 W, and standby at 0.3 W for this 44-inch fan. The run check uses high speed. Startup watts are not published.
+Practical guide (2026-12-07, hunter-1207): Hunter spec sheet adds two 7 W LED bulbs (fan high + lights about 26.5 W), DC motor, pull chains. The fan is hardwired: it needs a transfer switch or interlock and inlet installed by an electrician plus a 30 A station output; never back-feed with a male-to-male cord. Inverter overhead exceeds the fan draw, so a USB/12 V or plug-in fan is the better outage choice.
 
 ## Hunter 52881 44-inch ceiling fan, high speed
 
