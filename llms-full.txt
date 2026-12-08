@@ -740,6 +740,14 @@ https://willitrunpower.com/cpap-dc-vs-ac-power-station/
 - AC is better for bedside UPS (switchover times are published for AC only), Philips humidification, Air10 humidity on 10 A ports, or ports that cut out.
 - Medical: estimates only; confirm power sources with the device maker and clinician.
 
+## ResMed AirCurve 10 VAuto on battery (updated 2026-12-08) <!-- ac10-1208 -->
+https://willitrunpower.com/appliance/resmed-aircurve-10-vauto/
+- ResMed power table (1018528/11): 9 W no humidifier, 23 W HumidAir, 41 W HumidAir + ClimateLineAir, 5 W standby (AirCurve 11 VAuto: 8 / 34 / 66 W, 3 W standby). User guide: 90 W supply, 53 W (57 VA) typical, 104 W (108 VA) peak; Humidity Level Off on an external battery; 41-95 F; to 8,500 ft.
+- Nights (8 h) on 1,024 Wh: 2.9 HumidAir AC, 4.5 dry AC, 1.9 heated tube AC, 12.1 dry DC best case. Three nights on AC need ~678 / 1,073 / 1,581 Wh nameplate (dry / HumidAir / heated tube).
+- DC: Air10 DC/DC Converter 90W (model 370003) only; 12/24 V 13/6.5 A in, 51 W typical, 106 W peak; negative-ground; not on aircraft. DC modeled humidifier-off only.
+- Traps: 5 W standby + inverter idle ~300 Wh per 16 h day; BLUETTI AC180 ECO (AC 15-30 W for 1-4 h; DC 5-10 W) and EcoFlow AC timeout can cut a small load.
+- Medical: estimates only; confirm power sources with the device maker, supplier and clinician.
+
 ## Can a car battery run a CPAP? (updated 2026-11-17) <!-- carbatt1117 -->
 https://willitrunpower.com/can-a-car-battery-run-a-cpap/
 - Ah per 8 h night at 12 V = W x 8 / 0.85 / 12: AirSense 11 no humidifier (7 W) 5.5 Ah; HumidAir (19 W) 14.9 Ah; heated tube (55 W) 43.1 Ah. ResMed power table.
