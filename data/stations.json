@@ -160,6 +160,26 @@
     "sourceNote": "US spec table: 1,024 Wh, 6 outlets, 1,800 W (surge 3,600 W), X-Boost 2,200 W, about 12.5 kg (27.6 lb), LFP, 4,000 cycles to 80%+."
   },
   {
+    "slug": "ecoflow-delta-3-max",
+    "brand": "EcoFlow",
+    "model": "DELTA 3 Max",
+    "capacityWh": 2048,
+    "continuousW": 2400,
+    "surgeW": 4800,
+    "surgeAppliesToMotors": true,
+    "resistiveBoostW": 3400,
+    "boostName": "X-Boost",
+    "chemistry": "LiFePO4",
+    "cycles": null,
+    "cyclesRetention": null,
+    "weightLb": 45.6,
+    "dimensionsIn": "19.4 × 9.4 × 12.0",
+    "outlets": "4 AC outlets, 2,400 W total (20 A max per port). 1 USB-C at 100 W, 2 USB-C at 30 W total, 1 USB-A at 18 W, and a 12.6 V / 10 A car outlet.",
+    "launchPriceUsd": null,
+    "sourceUrl": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
+    "sourceNote": "US spec table checked 2026-12-11: 2,048 Wh (51.2 V, 40 Ah) LFP, 2,400 W AC (4,800 W surge, X-Boost 3,400 W), 500 W max PV input, UPS <10 ms, net weight 20.3 + 0.4 kg (about 45.6 lb), 494 × 239 × 305 mm, 5-year warranty (3 standard + 2 with app registration). No cycle rating or extra-battery port listed. Price $899 (list $1,199), ships by Dec 15."
+  },
+  {
     "slug": "ecoflow-delta-pro-3",
     "brand": "EcoFlow",
     "model": "DELTA Pro 3",
